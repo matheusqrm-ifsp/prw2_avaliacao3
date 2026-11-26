@@ -326,7 +326,7 @@ Remove um aluno do sistema.
 
 ## 👨‍💻 Autor
 
-**Matheus**  
+**Matheus Queiroz Ribeiro Moraes**  
 Instituto Federal de São Paulo — Câmpus São Carlos  
 Curso: Análise e Desenvolvimento de Sistemas  
 Disciplina: PRW2 — Programação para a Web II  
